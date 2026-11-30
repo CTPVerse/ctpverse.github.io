@@ -134,7 +134,7 @@ structural: true
             <article class="card" data-search="ctp great pyramid project campus ctptgppc egypt">
               <div class="card-top"><span class="abbr">CTPTGPPC</span><span class="tag">Project</span></div>
               <h3>CTP: The Great Pyramid Project &amp; Campus™</h3><p>The Great Pyramid project and campus — its LinkedIn showcase page, as listed on the Linktree hub.</p>
-              <a class="open" href="https://www.linkedin.com/showcase/ctp-the-great-pyramid-project-campus" target="_blank" rel="noopener">Open on LinkedIn</a>
+              <a class="open" href="https://www.linkedin.com/showcase/ctp-tgp" target="_blank" rel="noopener">Open on LinkedIn</a>
             </article>
             <article class="card" data-search="ctp seti ctpseti search extraterrestrial space research disclosure">
               <div class="card-top"><span class="abbr">CTPSETI</span><span class="tag">Space · Research</span></div>
