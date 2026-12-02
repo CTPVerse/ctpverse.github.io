@@ -53,7 +53,7 @@ structural: true
             </article>
             <article class="card" data-search="cemas power generation technologies cemas pgt amplification">
               <div class="card-top"><span class="abbr">CEMAS™</span><span class="tag">Power</span></div>
-              <h3>CEMAS™ Power Generation Technologies</h3><p>C-Energy Multiple Amplification System — the component that amplifies C-energy, at the heart of all planned CTP Energy Systems. Emissions-free power aligned with sustainability goals.</p>
+              <h3>CEMAS™ Power Generation Technologies</h3><p>CEMAS™ — the component that amplifies C-energy, at the heart of all planned CTP Energy Systems. Emissions-free power aligned with sustainability goals.</p>
               <a class="open" href="https://linktr.ee/resofactor" target="_blank" rel="noopener">Open via Linktree</a>
             </article>
             <article class="card" data-search="ctpaas anti aging sciences life extension longevity">

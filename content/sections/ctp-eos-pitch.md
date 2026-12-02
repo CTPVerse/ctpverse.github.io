@@ -20,7 +20,7 @@ Many investors evaluate opportunities based only on markets they understand. The
 
 #### The disclosure Linux
 
-That is what this pitch is for. CTP is the disclosure — not UFOs or UAPs, but the nature of consciousness, conscience and reality, the processes that create reality, and the C-domain, the non-physical layer of reality behind the physical one. CTP-EOS is how that disclosure reaches people: not as a document or a hearing, but as an operating system they can install, boot, and live in every day. That is why CTP-EOS is the disclosure Linux.
+That is what this pitch is for. CTP is the disclosure — not UFOs or UAPs, but the nature of consciousness and reality, the processes that create reality, and the C-domain, the non-physical layer of reality behind the physical one. CTP-EOS is how that disclosure reaches people: not as a document or a hearing, but as an operating system they can install, boot, and live in every day. That is why CTP-EOS is the disclosure Linux.
 
 #### Executive overview
 
