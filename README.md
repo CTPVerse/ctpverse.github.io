@@ -1,8 +1,13 @@
-# CTPVerse
+# ctpverse.github.io
+CTPVerse Dashboard site
 
-The public dashboard for CTP, Conscious Translational Physics, the science Resofactor continues from his late mentor Drazen Premate.
+The public website of the CTPVerse Dashboard, the public dashboard for CTP, Conscious Translational Physics, the science Resofactor continues from his late mentor Drazen Premate.
 
 Live site: https://ctpverse.github.io/
+
+The CTPVerse Dashboard is part of the CTPVerse, a network of sites built around Conscious Translational Physics (CTP). The site presents the Implications Report, the market scale document and projections, and the CTPVerse directory.
+
+Part of the CTPVerse: https://ctpverse.github.io/
 
 ## What it holds
 
