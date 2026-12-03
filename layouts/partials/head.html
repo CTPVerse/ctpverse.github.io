@@ -5,7 +5,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
-<title>{{ if .IsHome }}CTPVerse Dashboard{{ else }}{{ .Title }} · CTPVerse Dashboard{{ end }}</title>
+<title>{{ if .IsHome }}CTPVerse{{ else }}{{ .Title }} · CTPVerse{{ end }}</title>
 {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
 {{ $ufo := resources.Get "css/ufo-rotator.css" | minify | fingerprint }}
