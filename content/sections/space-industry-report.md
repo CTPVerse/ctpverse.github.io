@@ -14,7 +14,7 @@ Scale & Projections · Draft — October 2026
 
 ### Scale, in the market's own numbers
 
-<div class="ufo-rotator" role="img" aria-label="CTP Industrial Space Platform"><img src="/images/hero/ctp-industrial-space-platform.jpg" alt="CTP Space Systems, CTP Industrial Space Platform (CTPISP)" class="is-active" loading="lazy" /></div>
+<div class="ufo-rotator" role="img" aria-label="CTP Industrial Space Platform"><img src="/images/hero/ctp-industrial-space-platform.jpg" alt="CTP Space Systems, CTP Industrial Space Platform (CTPISP)" class="is-active" /></div>
 
 No institution is asked to validate CTP here. These are third-party figures, used only to set the scale of the arena CTP operates in.
 
