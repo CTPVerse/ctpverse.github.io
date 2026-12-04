@@ -3,7 +3,7 @@
       {{/* figures rendered from data/figures.json */}}
       {{ range $i, $f := site.Data.figures.hero }}
       <figure class="hero-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
-        <img src="{{ $f.src }}" alt="{{ $f.alt }}" width="1920" height="1080"{{ if ne $i 0 }} loading="lazy"{{ end }} />
+        <img src="{{ $f.src }}" alt="{{ $f.alt }}" width="1920" height="1080" />
       </figure>
       {{ end }}
 

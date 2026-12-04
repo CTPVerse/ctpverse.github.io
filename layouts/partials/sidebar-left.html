@@ -86,7 +86,7 @@
         <div class="art-viewport glyph-viewport">
         {{ range $i, $f := site.Data.figures.glyph }}
         <figure class="art-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
-          <img src="{{ $f.src }}" alt="{{ $f.alt }}" width="1024" height="1024"{{ if ne $i 0 }} loading="lazy"{{ end }} />
+          <img src="{{ $f.src }}" alt="{{ $f.alt }}" width="1024" height="1024" />
         </figure>
         {{ end }}
           <button type="button" class="art-arrow art-arrow-prev" id="glyphPrev" aria-label="Previous glyph">&#8249;</button>
