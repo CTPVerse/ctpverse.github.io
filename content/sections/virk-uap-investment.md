@@ -8,7 +8,7 @@ byline: By Rizwan Virk · The Sol Foundation White Papers · Volume 2, No. 1 · 
 ---
 
 
-<div class="ufo-rotator" role="img" aria-label="UFO sighting photographs"><img src="/assets/hero/beijing-china-1995.jpg" alt="Beijing, China — February 3, 1995" class="is-active" /><img src="/assets/hero/milan-italy-2005.jpg" alt="Milan, Italy — May 8, 2005" /><img src="/assets/hero/mixquic-mexico-2004.jpg" alt="Mixquic, Mexico — November 2, 2004" /><img src="/assets/hero/milan-italy-2004.jpg" alt="Milan, Italy — November 27, 2004" /></div>
+<div class="ufo-rotator" role="img" aria-label="UFO sighting photographs"><img src="/assets/hero/beijing-china-1995.jpg" srcset="/assets/hero/beijing-china-1995-800.jpg 800w, /assets/hero/beijing-china-1995.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Beijing, China — February 3, 1995" class="is-active" /><img src="/assets/hero/milan-italy-2005.jpg" srcset="/assets/hero/milan-italy-2005-800.jpg 800w, /assets/hero/milan-italy-2005.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Milan, Italy — May 8, 2005" /><img src="/assets/hero/mixquic-mexico-2004.jpg" srcset="/assets/hero/mixquic-mexico-2004-800.jpg 800w, /assets/hero/mixquic-mexico-2004.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Mixquic, Mexico — November 2, 2004" /><img src="/assets/hero/milan-italy-2004.jpg" srcset="/assets/hero/milan-italy-2004-800.jpg 800w, /assets/hero/milan-italy-2004.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Milan, Italy — November 27, 2004" /></div>
 
 Independent third-party paper. Not affiliated with CTP. Not an endorsement of CTP.
 

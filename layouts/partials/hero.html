@@ -3,7 +3,8 @@
       {{/* figures rendered from data/figures.json */}}
       {{ range $i, $f := site.Data.figures.hero }}
       <figure class="hero-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
-        <img src="{{ $f.src }}" alt="{{ $f.alt }}" width="1920" height="1080" />
+        {{ $ext := path.Ext $f.src }}{{ $base := strings.TrimSuffix $ext $f.src }}{{ $src800 := printf "%s-800%s" $base $ext }}
+        <img src="{{ $f.src }}" srcset="{{ $src800 }} 800w, {{ $f.src }} 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $f.alt }}" width="1920" height="1080" />
       </figure>
       {{ end }}
 
