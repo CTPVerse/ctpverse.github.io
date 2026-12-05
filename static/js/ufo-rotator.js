@@ -79,13 +79,28 @@
     box.setAttribute('aria-label', 'UFO sighting photographs');
     pool.forEach(function (item, i) {
       var img = document.createElement('img');
-      img.src = item.src;
+      /* Mobile delivery: only the showing image gets a src on build; the
+         rest carry data-src and load when the rotator reaches them. */
+      if (i === 0) { img.src = item.src; } else { img.setAttribute('data-src', item.src); }
       img.alt = item.cap;
       img.loading = 'lazy';
       if (i === 0) img.className = 'is-active';
       box.appendChild(img);
     });
     return box;
+  }
+
+  /* Set a deferred image's real src from its data-src (and a <picture>
+     <source>'s srcset from data-srcset, for server-rendered rotators). */
+  function loadImg(img) {
+    if (!img) return;
+    var pic = img.parentNode && img.parentNode.tagName === 'PICTURE' ? img.parentNode : null;
+    if (pic) {
+      var s = pic.querySelector('source[data-srcset]');
+      if (s) { s.setAttribute('srcset', s.getAttribute('data-srcset')); s.removeAttribute('data-srcset'); }
+    }
+    if (img.hasAttribute('data-src')) { img.setAttribute('src', img.getAttribute('data-src')); img.removeAttribute('data-src'); }
+    if (img.hasAttribute('data-srcset')) { img.setAttribute('srcset', img.getAttribute('data-srcset')); img.removeAttribute('data-srcset'); }
   }
 
   /* Cycle a rotator's images in random order, forever: advance every
@@ -112,6 +127,7 @@
         }
       }
       var next = order[pos];
+      loadImg(imgs[next]);
       imgs[current].classList.remove('is-active');
       imgs[next].classList.add('is-active');
       current = next;

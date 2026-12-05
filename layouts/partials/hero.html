@@ -4,7 +4,7 @@
       {{ range $i, $f := site.Data.figures.hero }}
       <figure class="hero-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
         {{ $ext := path.Ext $f.src }}{{ $base := strings.TrimSuffix $ext $f.src }}{{ $src800 := printf "%s-800%s" $base $ext }}
-        <img src="{{ $f.src }}" srcset="{{ $src800 }} 800w, {{ $f.src }} 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $f.alt }}" width="1920" height="1080" />
+        {{ if eq $i 0 }}<picture><source media="(max-width: 800px)" srcset="{{ $src800 }}"><img src="{{ $f.src }}" srcset="{{ $src800 }} 800w, {{ $f.src }} 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $f.alt }}" width="1920" height="1080" /></picture>{{ else }}<picture><source media="(max-width: 800px)" data-srcset="{{ $src800 }}"><img data-src="{{ $f.src }}" data-srcset="{{ $src800 }} 800w, {{ $f.src }} 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="{{ $f.alt }}" width="1920" height="1080" /></picture>{{ end }}
       </figure>
       {{ end }}
 

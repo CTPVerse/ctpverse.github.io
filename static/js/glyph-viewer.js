@@ -105,8 +105,26 @@
   var glyphIdx=0, timer=null;
   var reduceMotion=false;
   try{ reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  /* Mobile delivery: slides beyond the active one carry their image in
+     data-src / data-srcset (and data-srcset on the <picture> <source>) so
+     the browser fetches nothing for them on page load. Set the real
+     attributes just before a slide is shown. */
+  function loadSlide(slide){
+    if(!slide || slide.dataset.slideLoaded) return;
+    var pic=slide.querySelector('picture');
+    var img=slide.querySelector('img');
+    if(!img) return;
+    if(pic){
+      var srcEl=pic.querySelector('source[data-srcset]');
+      if(srcEl){ srcEl.setAttribute('srcset',srcEl.getAttribute('data-srcset')); srcEl.removeAttribute('data-srcset'); }
+    }
+    if(img.hasAttribute('data-src')){ img.setAttribute('src',img.getAttribute('data-src')); img.removeAttribute('data-src'); }
+    if(img.hasAttribute('data-srcset')){ img.setAttribute('srcset',img.getAttribute('data-srcset')); img.removeAttribute('data-srcset'); }
+    slide.dataset.slideLoaded='1';
+  }
   function showGlyph(idx,manual){
     glyphIdx=(idx+slides.length)%slides.length;
+    loadSlide(slides[glyphIdx]);
     slides.forEach(function(sl,i){
       var on=i===glyphIdx;
       sl.classList.toggle('is-active',on);

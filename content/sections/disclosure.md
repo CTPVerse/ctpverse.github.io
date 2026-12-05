@@ -12,7 +12,7 @@ In Resofactor’s words, CTP is the ‘disclosure science’ — not waiting for
 
 ### CTP: The Way to New Civilization
 
-<div class="ufo-rotator" role="img" aria-label="UFO Disclosure Trading Card"><img src="/images/hero/ufo-disclosure-card.jpg" srcset="/images/hero/ufo-disclosure-card-800.jpg 800w, /images/hero/ufo-disclosure-card.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="UFO Disclosure Trading Card, Resofactor" class="is-active" /></div>
+<div class="ufo-rotator" role="img" aria-label="UFO Disclosure Trading Card"><picture><source media="(max-width: 800px)" srcset="/images/hero/ufo-disclosure-card-800.jpg"><img src="/images/hero/ufo-disclosure-card.jpg" srcset="/images/hero/ufo-disclosure-card-800.jpg 800w, /images/hero/ufo-disclosure-card.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="UFO Disclosure Trading Card, Resofactor" class="is-active" /></picture></div>
 
 The LinkedIn writing under this movement reframes the whole UFO/UAP conversation: disclosure isn’t a press release to wait for — CTP itself is the disclosure, because it names the science behind the phenomena and the civilisation that follows from it.
 

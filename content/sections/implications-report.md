@@ -12,7 +12,7 @@ CTP — Conscious Translational Physics · Full Report
 
 ### History Has Already Been Made
 
-<div class="ufo-rotator" role="img" aria-label="CTP diamond craft"><img src="/images/hero/ctp-diamond-craft.jpg" srcset="/images/hero/ctp-diamond-craft-800.jpg 800w, /images/hero/ctp-diamond-craft.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="CTP diamond craft" class="is-active" /></div>
+<div class="ufo-rotator" role="img" aria-label="CTP diamond craft"><picture><source media="(max-width: 800px)" srcset="/images/hero/ctp-diamond-craft-800.jpg"><img src="/images/hero/ctp-diamond-craft.jpg" srcset="/images/hero/ctp-diamond-craft-800.jpg 800w, /images/hero/ctp-diamond-craft.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="CTP diamond craft" class="is-active" /></picture></div>
 
 **I identified the mechanism — not the phenomenon, the operating principle — behind UAPs, and I set out here what that means.**
 

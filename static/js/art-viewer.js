@@ -72,8 +72,20 @@
   var artIdx=0, timer=null;
   var reduceMotion=false;
   try{ reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
+  /* Mobile delivery: slides beyond the active one carry their image in
+     data-src so the browser fetches nothing for them on page load. Set the
+     real src just before a slide is shown. (CE images are 512px sources
+     with no -800 variant — a mobile variant would upscale them.) */
+  function loadSlide(slide){
+    if(!slide || slide.dataset.slideLoaded) return;
+    var img=slide.querySelector('img');
+    if(!img) return;
+    if(img.hasAttribute('data-src')){ img.setAttribute('src',img.getAttribute('data-src')); img.removeAttribute('data-src'); }
+    slide.dataset.slideLoaded='1';
+  }
   function showArt(idx,manual){
     artIdx=(idx+slides.length)%slides.length;
+    loadSlide(slides[artIdx]);
     slides.forEach(function(s,i){
       var on=i===artIdx;
       s.classList.toggle('is-active',on);

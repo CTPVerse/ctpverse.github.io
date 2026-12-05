@@ -15,6 +15,7 @@
     var prev = slides[idx];
     idx = (n + slides.length) % slides.length;
     var next = slides[idx];
+    loadSlide(next);
     if(prev !== next){
       prev.classList.remove('is-active');
       next.classList.add('is-active');
@@ -24,6 +25,22 @@
     var pool = [];
     for(var i=0;i<slides.length;i++){ if(i!==idx) pool.push(i); }
     return pool[Math.floor(Math.random()*pool.length)];
+  }
+  /* Mobile delivery: strips beyond the active one carry their image in
+     data-src / data-srcset (and data-srcset on the <picture> <source>) so
+     the browser fetches nothing for them on page load. Set the real
+     attributes just before a strip is shown. */
+  function loadSlide(slide){
+    if(!slide || slide.dataset.slideLoaded) return;
+    var pic=slide.querySelector('picture');
+    var img=slide.querySelector('img');
+    if(!img) return;
+    if(pic){
+      var srcEl=pic.querySelector('source[data-srcset]');
+      if(srcEl){ srcEl.setAttribute('srcset',srcEl.getAttribute('data-srcset')); srcEl.removeAttribute('data-srcset'); }
+    }
+    if(img.hasAttribute('data-src')){ img.setAttribute('src',img.getAttribute('data-src')); img.removeAttribute('data-src'); }
+    slide.dataset.slideLoaded='1';
   }
   function stop(){ if(timer){ clearInterval(timer); timer = null; } }
   function start(){
@@ -41,11 +58,11 @@
       toggle.classList.toggle('is-off', off);
     }
     try{ localStorage.setItem('ctpcea-off', off ? '1' : '0'); }catch(e){}
-    if(off) stop(); else start();
+    if(off) stop(); else { loadSlide(slides[idx]); start(); }
   }
   /* Random start on every visit (never the same strip twice in a row). */
   slides.forEach(function(s,i){ s.classList.toggle('is-active', i===idx); });
-  if(isOff()){ applyOff(true); } else { start(); }
+  if(isOff()){ applyOff(true); } else { loadSlide(slides[idx]); start(); }
   if(toggle){
     toggle.addEventListener('click', function(){
       applyOff(!section.classList.contains('is-off'));

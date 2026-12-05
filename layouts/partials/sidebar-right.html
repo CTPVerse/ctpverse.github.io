@@ -34,7 +34,7 @@
         <div class="art-viewport">
         {{ range $i, $f := site.Data.figures.ce }}
         <figure class="art-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
-          <img src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" />
+          {{ if eq $i 0 }}<img src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" />{{ else }}<img data-src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" />{{ end }}
         </figure>
         {{ end }}
           <button type="button" class="art-arrow art-arrow-prev" id="artPrev" aria-label="Previous artwork">&#8249;</button>

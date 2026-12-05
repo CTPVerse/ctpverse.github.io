@@ -87,7 +87,7 @@
         {{ range $i, $f := site.Data.figures.glyph }}
         <figure class="art-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
           {{ $ext := path.Ext $f.src }}{{ $base := strings.TrimSuffix $ext $f.src }}{{ $src800 := printf "%s-800%s" $base $ext }}
-          <img src="{{ $f.src }}" srcset="{{ $src800 }} 800w, {{ $f.src }} 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="{{ $f.alt }}" width="1024" height="1024" />
+          {{ if eq $i 0 }}<picture><source media="(max-width: 800px)" srcset="{{ $src800 }}"><img src="{{ $f.src }}" srcset="{{ $src800 }} 800w, {{ $f.src }} 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="{{ $f.alt }}" width="1024" height="1024" /></picture>{{ else }}<picture><source media="(max-width: 800px)" data-srcset="{{ $src800 }}"><img data-src="{{ $f.src }}" data-srcset="{{ $src800 }} 800w, {{ $f.src }} 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="{{ $f.alt }}" width="1024" height="1024" /></picture>{{ end }}
         </figure>
         {{ end }}
           <button type="button" class="art-arrow art-arrow-prev" id="glyphPrev" aria-label="Previous glyph">&#8249;</button>
