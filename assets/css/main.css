@@ -992,11 +992,11 @@
   .mark{
     width:64px; height:64px; background:var(--mark-bg); color:var(--mark-text);
     border:1px solid var(--border-soft);
-    display:flex; align-items:center; justify-content:center; font-family:"Rajdhani",sans-serif;
+    display:flex; align-items:center; justify-content:center; font-family:"Orbitron",sans-serif;
     font-weight:700; font-size:25px; letter-spacing:2px; flex:0 0 auto;
   }
   .brand h1{
-    font-family:"Rajdhani",sans-serif; font-weight:700; font-size:30px;
+    font-family:"Orbitron",sans-serif; font-weight:700; font-size:30px;
     letter-spacing:3px; color:var(--heading); line-height:1.05; margin:0;
     text-transform:uppercase;
   }
