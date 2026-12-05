@@ -80,6 +80,11 @@
     if(!slide || slide.dataset.slideLoaded) return;
     var img=slide.querySelector('img');
     if(!img) return;
+    var pic=slide.querySelector('picture');
+    if(pic){
+      var srcEl=pic.querySelector('source');
+      if(srcEl && srcEl.dataset.srcset && !srcEl.getAttribute('srcset')){ srcEl.setAttribute('srcset',srcEl.dataset.srcset); }
+    }
     if(img.hasAttribute('data-src')){ img.setAttribute('src',img.getAttribute('data-src')); img.removeAttribute('data-src'); }
     slide.dataset.slideLoaded='1';
   }

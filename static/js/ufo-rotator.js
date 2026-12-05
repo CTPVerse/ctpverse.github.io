@@ -78,14 +78,27 @@
     box.setAttribute('role', 'img');
     box.setAttribute('aria-label', 'UFO sighting photographs');
     pool.forEach(function (item, i) {
+      /* Mobile delivery: the <picture> media query serves the -800 file on
+         phones regardless of DPR. Slides after the first carry data-src and
+         fetch nothing until the rotator shows them. */
+      var mobile = item.src.replace(/\.jpg$/, '-800.jpg');
+      var pic = document.createElement('picture');
+      var source = document.createElement('source');
+      source.setAttribute('media', '(max-width: 800px)');
       var img = document.createElement('img');
-      /* Mobile delivery: only the showing image gets a src on build; the
-         rest carry data-src and load when the rotator reaches them. */
-      if (i === 0) { img.src = item.src; } else { img.setAttribute('data-src', item.src); }
       img.alt = item.cap;
       img.loading = 'lazy';
-      if (i === 0) img.className = 'is-active';
-      box.appendChild(img);
+      if (i === 0) {
+        img.className = 'is-active';
+        source.setAttribute('srcset', mobile);
+        img.src = item.src;
+      } else {
+        source.setAttribute('data-srcset', mobile);
+        img.setAttribute('data-src', item.src);
+      }
+      pic.appendChild(source);
+      pic.appendChild(img);
+      box.appendChild(pic);
     });
     return box;
   }

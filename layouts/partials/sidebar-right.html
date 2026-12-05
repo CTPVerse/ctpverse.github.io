@@ -33,8 +33,9 @@
       <div class="art-viewer" id="artViewer" aria-roledescription="carousel" aria-label="Visions from C-domain">
         <div class="art-viewport">
         {{ range $i, $f := site.Data.figures.ce }}
+        {{ $mob := replace $f.src ".jpg" "-400.jpg" }}
         <figure class="art-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
-          {{ if eq $i 0 }}<img src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" />{{ else }}<img data-src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" />{{ end }}
+          {{ if eq $i 0 }}<picture><source media="(max-width: 800px)" srcset="{{ $mob }}" /><img src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" /></picture>{{ else }}<picture><source media="(max-width: 800px)" data-srcset="{{ $mob }}" /><img data-src="{{ $f.src }}" alt="{{ $f.alt }}" width="512" height="768" /></picture>{{ end }}
         </figure>
         {{ end }}
           <button type="button" class="art-arrow art-arrow-prev" id="artPrev" aria-label="Previous artwork">&#8249;</button>
@@ -53,7 +54,7 @@
 <div class="block" id="support-ctp">
         <div class="block-title">Support CTP — GoFundMe</div>
         <p class="support-subtitle">The CTP crowdsourcing initiative for the startup.</p>
-        <a class="support-logo-link" href="https://gofund.me/4ea0e225c" target="_blank" rel="noopener" aria-label="Support CTP on GoFundMe — CTP Energy logo"><img class="support-logo" src="/images/branding/ctp-energy-logo.jpg" alt="CTP Energy logo — black disc with C at top, T bottom left, P bottom right, and ENERGY across the middle" width="640" height="640" /></a>
+        <a class="support-logo-link" href="https://gofund.me/4ea0e225c" target="_blank" rel="noopener" aria-label="Support CTP on GoFundMe — CTP Energy logo"><picture><source media="(max-width: 800px)" srcset="/images/branding/ctp-energy-logo-400.jpg" /><picture><source media="(max-width: 800px)" srcset="/images/branding/ctp-energy-logo-400.jpg" /><img class="support-logo" src="/images/branding/ctp-energy-logo.jpg" alt="CTP Energy logo — black disc with C at top, T bottom left, P bottom right, and ENERGY across the middle" width="640" height="640"   /></picture></picture></a>
         <div class="block-body support-body">
           <p>Resofactor has built the CTPVerse, the CTP Phase I Archive, CTP-EOS and this dashboard with very little money, funding or resources behind him — carrying the work of Conscious Translational Physics forward largely on his own.</p>
           <p>With patron support and angel investors stepping up now, CTP goes much further: the research, the facility and the craft development laid out on this dashboard can move from documentation into build.</p>
