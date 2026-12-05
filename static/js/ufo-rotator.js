@@ -23,34 +23,34 @@
        most recent dated sightings. */
   var POOLS = {
     'prospectus': [
-      { src: '/assets/hero/beijing-china-1995.jpg', cap: 'Beijing, China — February 3, 1995' },
-      { src: '/assets/hero/denver-colorado-1991.jpg', cap: 'Denver, Colorado, USA — 1991' },
-      { src: '/assets/hero/santa-monica-california-1990.jpg', cap: 'Santa Monica, California, USA — 1990' },
-      { src: '/assets/hero/gulf-breeze-florida-1994.jpg', cap: 'Gulf Breeze, Florida, USA — 1994' }
+      { src: '/images/hero/beijing-china-1995.jpg', cap: 'Beijing, China — February 3, 1995' },
+      { src: '/images/hero/denver-colorado-1991.jpg', cap: 'Denver, Colorado, USA — 1991' },
+      { src: '/images/hero/santa-monica-california-1990.jpg', cap: 'Santa Monica, California, USA — 1990' },
+      { src: '/images/hero/gulf-breeze-florida-1994.jpg', cap: 'Gulf Breeze, Florida, USA — 1994' }
     ],
     'fact-sheet': [
-      { src: '/assets/hero/milan-italy-2005.jpg', cap: 'Milan, Italy — May 8, 2005' },
-      { src: '/assets/hero/espirito-santo-brazil-1991.jpg', cap: 'Espírito Santo, Brazil — May 29, 1991' },
-      { src: '/assets/hero/canaima-venezuela-1990.jpg', cap: 'Canaima, Venezuela — 1990' },
-      { src: '/assets/hero/fyffe-alabama-1976.jpg', cap: 'Fyffe, Alabama, USA — 1976' }
+      { src: '/images/hero/milan-italy-2005.jpg', cap: 'Milan, Italy — May 8, 2005' },
+      { src: '/images/hero/espirito-santo-brazil-1991.jpg', cap: 'Espírito Santo, Brazil — May 29, 1991' },
+      { src: '/images/hero/canaima-venezuela-1990.jpg', cap: 'Canaima, Venezuela — 1990' },
+      { src: '/images/hero/fyffe-alabama-1976.jpg', cap: 'Fyffe, Alabama, USA — 1976' }
     ],
     'compliance': [
-      { src: '/assets/hero/milan-italy-2004.jpg', cap: 'Milan, Italy — November 27, 2004' },
-      { src: '/assets/hero/scottsdale-arizona-1995.jpg', cap: 'Scottsdale, Arizona, USA — October 3, 1995' },
-      { src: '/assets/hero/topanga-canyon-california-1997.jpg', cap: 'Topanga Canyon, California, USA — 1997' },
-      { src: '/assets/hero/tepoztlan-mexico-1992.jpg', cap: 'Tepoztlán, Mexico — June 7, 1992' }
+      { src: '/images/hero/milan-italy-2004.jpg', cap: 'Milan, Italy — November 27, 2004' },
+      { src: '/images/hero/scottsdale-arizona-1995.jpg', cap: 'Scottsdale, Arizona, USA — October 3, 1995' },
+      { src: '/images/hero/topanga-canyon-california-1997.jpg', cap: 'Topanga Canyon, California, USA — 1997' },
+      { src: '/images/hero/tepoztlan-mexico-1992.jpg', cap: 'Tepoztlán, Mexico — June 7, 1992' }
     ],
     'conversations': [
-      { src: '/assets/hero/bryce-canyon-utah-1996.jpg', cap: 'Bryce Canyon, Utah, USA — July 1996' },
-      { src: '/assets/hero/kannarraville-utah-1996.jpg', cap: 'Kannarraville, Utah, USA — June 6, 1996' },
-      { src: '/assets/hero/ufos-over-whitehouse.jpg', cap: 'UFOs over the White House — July 1952' },
-      { src: '/assets/hero/cylindrical-craft-1950.jpg', cap: 'Cylindrical craft — New York, 1950' }
+      { src: '/images/hero/bryce-canyon-utah-1996.jpg', cap: 'Bryce Canyon, Utah, USA — July 1996' },
+      { src: '/images/hero/kannarraville-utah-1996.jpg', cap: 'Kannarraville, Utah, USA — June 6, 1996' },
+      { src: '/images/hero/ufos-over-whitehouse.jpg', cap: 'UFOs over the White House — July 1952' },
+      { src: '/images/hero/cylindrical-craft-1950.jpg', cap: 'Cylindrical craft — New York, 1950' }
     ],
     'virk': [
-      { src: '/assets/hero/beijing-china-1995.jpg', cap: 'Beijing, China — February 3, 1995' },
-      { src: '/assets/hero/milan-italy-2005.jpg', cap: 'Milan, Italy — May 8, 2005' },
-      { src: '/assets/hero/mixquic-mexico-2004.jpg', cap: 'Mixquic, Mexico — November 2, 2004' },
-      { src: '/assets/hero/milan-italy-2004.jpg', cap: 'Milan, Italy — November 27, 2004' }
+      { src: '/images/hero/beijing-china-1995.jpg', cap: 'Beijing, China — February 3, 1995' },
+      { src: '/images/hero/milan-italy-2005.jpg', cap: 'Milan, Italy — May 8, 2005' },
+      { src: '/images/hero/mixquic-mexico-2004.jpg', cap: 'Mixquic, Mexico — November 2, 2004' },
+      { src: '/images/hero/milan-italy-2004.jpg', cap: 'Milan, Italy — November 27, 2004' }
     ]
   };
 
