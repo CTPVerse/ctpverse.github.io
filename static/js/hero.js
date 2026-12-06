@@ -81,7 +81,14 @@
     'CTP-EOS banner — Tri-Force',
     'Cylindrical craft — CTP Spaceliner\u2122 — New York, 1950',
     'Nikola Tesla — CTP has arrived',
-    'Silver disc UFO over snow-capped mountains'
+    'Silver disc UFO over snow-capped mountains',
+    'Red disc UFO near St. George — UFOs Around the World, Cosmo Special, 1974',
+    'Flying saucer visiting a temple — Cosmo Special, 1974',
+    'UFO light trails — Cosmo Special, 1974',
+    'Writing lights — Cosmo Special, 1974',
+    'Disc over a cliff — Cosmo Special, 1974',
+    'Flying saucer over Oregon — Cosmo Special, 1974',
+    'Reticle sighting — Cosmo Special, 1974'
   ];
   var slides=[].slice.call(banner.querySelectorAll('.hero-slide'));
   /* Each slide's own hero number, parsed from its image filename (hero-NN-...).
