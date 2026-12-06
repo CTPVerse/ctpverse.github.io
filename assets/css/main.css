@@ -439,6 +439,7 @@
   }
   /* CTPETEAMS: module title headers take the triangle blue, on a dark strip so they read. */
 :root[data-theme="ctpeteams"] .block-title{color:#5ED0F0}
+  :root[data-theme="ctpeteams"] .brand h1{color:#5ED0F0}
   /* CTPENN — Midnight black-and-white, title and mark letters in the lighter orange (#F0A75E). Default template for CTPENN. */
 :root[data-theme="ctpenn"]{
     color-scheme:dark;
@@ -453,6 +454,7 @@
   }
   /* CTPENN: module title headers take the lighter orange, on a dark strip so they read. */
 :root[data-theme="ctpenn"] .block-title{color:#F0A75E}
+  :root[data-theme="ctpenn"] .brand h1{color:#F0A75E}
   /* CTP TECKNOTRONIC PSY — black and dark gray, cyan highlights */
   :root[data-theme="tecknotronic-psy"]{
     color-scheme:dark;
