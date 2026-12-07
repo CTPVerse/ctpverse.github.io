@@ -17,67 +17,67 @@ The copy these scans come from was listed by Pinakotheca, a bookseller of rare a
 
 ### 1. Red disc near St. George
 
-![Red-orange glowing disc near St. George](/images/cosmo-1974/slide-01.jpg)
+<img src="/images/cosmo-1974/slide-01.jpg" srcset="/images/cosmo-1974/slide-01-800.jpg 800w, /images/cosmo-1974/slide-01.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Red-orange glowing disc near St. George" loading="eager" fetchpriority="high">
 
 A red-orange glowing disc in the sky near St. George.
 
 ### 2. Dark saucer over Balwyn, Australia
 
-![Dark saucer over Balwyn, Australia](/images/cosmo-1974/slide-02.jpg)
+<img src="/images/cosmo-1974/slide-02.jpg" srcset="/images/cosmo-1974/slide-02-800.jpg 800w, /images/cosmo-1974/slide-02.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Dark saucer over Balwyn, Australia" loading="lazy">
 
 A dark saucer photographed over Balwyn, Australia.
 
 ### 3. Disc near a Japanese temple
 
-![Disc near a Japanese temple roof](/images/cosmo-1974/slide-03.jpg)
+<img src="/images/cosmo-1974/slide-03.jpg" srcset="/images/cosmo-1974/slide-03-800.jpg 800w, /images/cosmo-1974/slide-03.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Disc near a Japanese temple roof" loading="lazy">
 
 A disc near a Japanese temple roof.
 
 ### 4. Light trails
 
-![Diagonal light-trail streaks, long exposure](/images/cosmo-1974/slide-04.jpg)
+<img src="/images/cosmo-1974/slide-04.jpg" srcset="/images/cosmo-1974/slide-04-800.jpg 800w, /images/cosmo-1974/slide-04.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Diagonal light-trail streaks, long exposure" loading="lazy">
 
 Diagonal light-trail streaks, a long exposure.
 
 ### 5. Writing lights
 
-![Writing lights — dancers with no audience?](/images/cosmo-1974/slide-05.jpg)
+<img src="/images/cosmo-1974/slide-05.jpg" srcset="/images/cosmo-1974/slide-05-800.jpg 800w, /images/cosmo-1974/slide-05.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Writing lights — dancers with no audience?" loading="lazy">
 
 "WRITING LIGHTS — DANCERS WITH NO AUDIENCE?" — light trails in the night sky.
 
 ### 6. A dot in the sky
 
-![Grainy black-and-white dot in the sky over trees and hills](/images/cosmo-1974/slide-06.jpg)
+<img src="/images/cosmo-1974/slide-06.jpg" srcset="/images/cosmo-1974/slide-06-800.jpg 800w, /images/cosmo-1974/slide-06.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Grainy black-and-white dot in the sky over trees and hills" loading="lazy">
 
 A grainy black-and-white photograph: a small dot in the sky over trees and hills.
 
 ### 7. Disc over a cliff — "FLYING SAUCER OVER OREGON!"
 
-![Disc over a rocky cliff](/images/cosmo-1974/slide-07.jpg)
+<img src="/images/cosmo-1974/slide-07.jpg" srcset="/images/cosmo-1974/slide-07-800.jpg 800w, /images/cosmo-1974/slide-07.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Disc over a rocky cliff" loading="lazy">
 
 A disc over a rocky cliff, captioned in the book "FLYING SAUCER OVER OREGON!"
 
 ### 8. Black disc
 
-![Black disc in a grainy black-and-white sky](/images/cosmo-1974/slide-08.jpg)
+<img src="/images/cosmo-1974/slide-08.jpg" srcset="/images/cosmo-1974/slide-08-800.jpg 800w, /images/cosmo-1974/slide-08.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Black disc in a grainy black-and-white sky" loading="lazy">
 
 A black disc in a grainy black-and-white sky.
 
 ### 9. Tiny UFO above a suspension bridge
 
-![Tiny UFO above a suspension bridge under construction](/images/cosmo-1974/slide-09.jpg)
+<img src="/images/cosmo-1974/slide-09.jpg" srcset="/images/cosmo-1974/slide-09-800.jpg 800w, /images/cosmo-1974/slide-09.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Tiny UFO above a suspension bridge under construction" loading="lazy">
 
 A tiny UFO above a suspension bridge under construction.
 
 ### 10. Hand reaching toward a targeting reticle
 
-![Hand reaching toward a targeting reticle over a seascape](/images/cosmo-1974/slide-10.jpg)
+<img src="/images/cosmo-1974/slide-10.jpg" srcset="/images/cosmo-1974/slide-10-800.jpg 800w, /images/cosmo-1974/slide-10.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Hand reaching toward a targeting reticle over a seascape" loading="lazy">
 
 A hand reaching toward a targeting reticle over a seascape.
 
 ### 11. The book cover
 
-![Book cover: UFO写真集 1 / UFOs AROUND THE WORLD / COSMO](/images/cosmo-1974/slide-11.jpg)
+<img src="/images/cosmo-1974/slide-11.jpg" srcset="/images/cosmo-1974/slide-11-800.jpg 800w, /images/cosmo-1974/slide-11.jpg 1200w" sizes="(max-width: 680px) 100vw, 1200px" alt="Book cover: UFO写真集 1 / UFOs AROUND THE WORLD / COSMO" loading="lazy">
 
 The cover: *UFO写真集 1 / UFOs AROUND THE WORLD / COSMO*.
 
