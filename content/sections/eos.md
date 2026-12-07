@@ -5,7 +5,7 @@ weight: 170
 module_class: module
 ---
 
-<p><a href="https://ctp-eos.github.io/" target="_blank" rel="noopener"><img src="/images/ctp-eos/ctp-eos-horz-banner.jpg" alt="CTP-EOS banner — triangular CTP-EOS logo with C at the top, EOS across the middle, T at bottom left and P at bottom right, on a dark blue gradient" /></a></p>
+<p><a href="https://ctp-eos.github.io/" target="_blank" rel="noopener"><picture><source media="(max-width: 800px)" srcset="/images/ctp-eos/ctp-eos-horz-banner-800.jpg" /><img src="/images/ctp-eos/ctp-eos-horz-banner.jpg" srcset="/images/ctp-eos/ctp-eos-horz-banner-800.jpg 800w, /images/ctp-eos/ctp-eos-horz-banner.jpg 2048w" sizes="(max-width: 800px) 100vw, 2048px" alt="CTP-EOS banner — triangular CTP-EOS logo with C at the top, EOS across the middle, T at bottom left and P at bottom right, on a dark blue gradient" loading="lazy" /></picture></a></p>
 
 CTP-EOS — Dev & Rollout
 

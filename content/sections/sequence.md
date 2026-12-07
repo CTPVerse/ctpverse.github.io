@@ -8,7 +8,7 @@ byline: By Resofactor · The order I build in — stated plainly, so everything 
 ---
 
 
-<div class="ufo-rotator" role="img" aria-label="CTP Energy Computer"><picture><source media="(max-width: 800px)" srcset="/images/hero/ctp-energy-computer-800.jpg"><img src="/images/hero/ctp-energy-computer.jpg" srcset="/images/hero/ctp-energy-computer-800.jpg 800w, /images/hero/ctp-energy-computer.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="CTP Energy Computer — Beyond Quantum. Built for Conscious." class="is-active" /></picture></div>
+<div class="ufo-rotator" role="img" aria-label="CTP Energy Computer"><picture><source media="(max-width: 800px)" srcset="/images/hero/ctp-energy-computer-800.jpg"><img src="/images/hero/ctp-energy-computer.jpg" srcset="/images/hero/ctp-energy-computer-800.jpg 800w, /images/hero/ctp-energy-computer.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="CTP Energy Computer — Beyond Quantum. Built for Conscious." class="is-active" loading="lazy" /></picture></div>
 
 **Capital comes first.** My order is capital first, research second, craft third — and that order stays.
 

@@ -12,7 +12,7 @@ byline: Content from the CTP is Disclosure repository · github.com/CTPIDM/ctp-i
 <p>If realized, it promises to reshape <strong>physics</strong>, <strong>space exploration</strong>, and <strong>global economies</strong> — redefining what’s possible for humanity’s future.</p>
           </div>
 
-<p><a href="https://www.ctp-energy.com"><picture><source media="(max-width: 800px)" srcset="/images/p2/p2-ctp-craft-in-formation-800.jpg" /><img class="p2-banner" src="/images/p2/p2-ctp-craft-in-formation.png" alt="CTP craft in formation" /></picture></a></p>
+<p><a href="https://www.ctp-energy.com"><picture><source media="(max-width: 800px)" srcset="/images/p2/p2-ctp-craft-in-formation-800.jpg" /><img class="p2-banner" src="/images/p2/p2-ctp-craft-in-formation.png" alt="CTP craft in formation" loading="lazy" /></picture></a></p>
 
 <div class="p2-text">
 <p><strong>Welcome to the official GitHub repository for the global movement: "CTP is Disclosure."</strong></p>

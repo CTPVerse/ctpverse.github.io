@@ -6,7 +6,7 @@
 
 <div class="block">
         <div class="block-title">CTPVERSE Organization</div>
-        <div class="block-body u-lh-0"><a href="https://github.com/CTPVerse" target="_blank" rel="noopener" title="CTPVerse on GitHub — visit the organization page"><img src="/images/branding/ctpverse-org-avatar.jpg" srcset="/images/branding/ctpverse-org-avatar-800.jpg 800w, /images/branding/ctpverse-org-avatar.jpg 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="CTPVerse" width="460" height="460" class="u-img-fill" /></a></div>
+        <div class="block-body u-lh-0"><a href="https://github.com/CTPVerse" target="_blank" rel="noopener" title="CTPVerse on GitHub — visit the organization page"><img src="/images/branding/ctpverse-org-avatar.jpg" srcset="/images/branding/ctpverse-org-avatar-800.jpg 800w, /images/branding/ctpverse-org-avatar.jpg 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="CTPVerse" width="460" height="460" class="u-img-fill" loading="lazy" /></a></div>
       </div>
       <div class="block">
         <div class="block-title">Main Menu</div>
@@ -85,9 +85,12 @@
       <div class="art-viewer" id="glyphViewer" aria-roledescription="carousel" aria-label="CTP Energy Glyphs">
         <div class="art-viewport glyph-viewport">
         {{ range $i, $f := site.Data.figures.glyph }}
+        {{ $ext := path.Ext $f.src }}{{ $base := strings.TrimSuffix $ext $f.src }}{{ $src800 := printf "%s-800%s" $base $ext }}
+        {{/* All slides lazy: the viewer starts on a random slide, so no
+             single slide is the eager one — glyph-viewer.js loads the slide
+             it shows (see loadSlide). */}}
         <figure class="art-slide{{ if eq $i 0 }} is-active{{ end }}"{{ if ne $i 0 }} aria-hidden="true"{{ end }}>
-          {{ $ext := path.Ext $f.src }}{{ $base := strings.TrimSuffix $ext $f.src }}{{ $src800 := printf "%s-800%s" $base $ext }}
-          {{ if eq $i 0 }}<picture><source media="(max-width: 800px)" srcset="{{ $src800 }}"><img src="{{ $f.src }}" srcset="{{ $src800 }} 800w, {{ $f.src }} 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="{{ $f.alt }}" width="1024" height="1024" /></picture>{{ else }}<picture><source media="(max-width: 800px)" data-srcset="{{ $src800 }}"><img data-src="{{ $f.src }}" data-srcset="{{ $src800 }} 800w, {{ $f.src }} 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="{{ $f.alt }}" width="1024" height="1024" /></picture>{{ end }}
+          <picture><source media="(max-width: 800px)" data-srcset="{{ $src800 }}"><img data-src="{{ $f.src }}" data-srcset="{{ $src800 }} 800w, {{ $f.src }} 1024w" sizes="(max-width: 800px) 100vw, 1024px" alt="{{ $f.alt }}" width="1024" height="1024" /></picture>
         </figure>
         {{ end }}
           <button type="button" class="art-arrow art-arrow-prev" id="glyphPrev" aria-label="Previous glyph">&#8249;</button>
@@ -158,6 +161,6 @@
 
       <div class="block" id="ctpverse-sites">
         <div class="block-title">CTPVerse Sites</div>
-        <div class="block-body u-lh-0"><a id="ctpverse-sites-link" class="u-block-lh-0" href="https://ctp-eos.github.io/" target="_blank" rel="noopener" title="CTP-EOS — visit the live site"><img id="ctpverse-sites-img" src="/assets/sites/ctp-eos-triangle-logo-mobile.jpg" alt="CTP-EOS" width="360" height="360" class="u-img-fill" /></a></div>
+        <div class="block-body u-lh-0"><a id="ctpverse-sites-link" class="u-block-lh-0" href="https://ctp-eos.github.io/" target="_blank" rel="noopener" title="CTP-EOS — visit the live site"><img id="ctpverse-sites-img" src="/assets/sites/ctp-eos-triangle-logo-mobile.jpg" alt="CTP-EOS" width="360" height="360" class="u-img-fill" loading="lazy" /></a></div>
       </div>
 </div>

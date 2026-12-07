@@ -12,7 +12,7 @@ Editorial
 
 ### The basics of CTPSci, in your mind first
 
-<div class="ufo-rotator" role="img" aria-label="Unlocking the Universe — CTP Energy Science"><picture><source media="(max-width: 800px)" srcset="/images/hero/unlocking-universe-800.jpg"><img src="/images/hero/unlocking-universe.jpg" srcset="/images/hero/unlocking-universe-800.jpg 800w, /images/hero/unlocking-universe.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Unlocking the Universe, CTP Energy Science" class="is-active" /></picture></div>
+<div class="ufo-rotator" role="img" aria-label="Unlocking the Universe — CTP Energy Science"><picture><source media="(max-width: 800px)" srcset="/images/hero/unlocking-universe-800.jpg"><img src="/images/hero/unlocking-universe.jpg" srcset="/images/hero/unlocking-universe-800.jpg 800w, /images/hero/unlocking-universe.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Unlocking the Universe, CTP Energy Science" class="is-active" loading="lazy" /></picture></div>
 
 The basics of CTPSci Sciences must be understood on their own terms, their own ontology, and the principles of CTP Energy and the CTP Model as given via CTP materials and resources as published and presented.
 

@@ -8,7 +8,7 @@ byline: The CTP-EOS pitch — why CTP-EOS is the disclosure Linux · Executive o
 ---
 
 
-![CTP-EOS Tri-Force — metallic blue triangle on a dark blue background](/images/ctp-eos/ctp-eos-pitch-tri-force.jpg)
+<picture><source media="(max-width: 800px)" srcset="/images/ctp-eos/ctp-eos-pitch-tri-force-800.jpg" /><img src="/images/ctp-eos/ctp-eos-pitch-tri-force.jpg" srcset="/images/ctp-eos/ctp-eos-pitch-tri-force-800.jpg 800w, /images/ctp-eos/ctp-eos-pitch-tri-force.jpg 1792w" sizes="(max-width: 800px) 100vw, 1792px" alt="CTP-EOS Tri-Force — metallic blue triangle on a dark blue background" loading="lazy" /></picture>
 
 CTP-EOS · The Operating System · Digital Gateway to the CTPVerse
 
@@ -60,7 +60,7 @@ The opportunity is not limited to traditional Linux users. CTP-EOS intersects se
 
 **6. Psytrance, EDM & creative communities.** The connection between electronic music, digital creativity, visionary art, and alternative culture is well established. These communities value unique aesthetics, technology experimentation, creative freedom, and immersive digital experiences. CTP-EOS has potential positioning as a creative operating environment for producers, musicians, visual artists, and digital creators.
 
-![Boom Festival 2022 main stage — a massive crowd under a vivid pink and purple canopy](/images/ctp-eos/ctp-eos-pitch-boom-2022.jpg)
+<picture><source media="(max-width: 800px)" srcset="/images/ctp-eos/ctp-eos-pitch-boom-2022-800.jpg" /><img src="/images/ctp-eos/ctp-eos-pitch-boom-2022.jpg" srcset="/images/ctp-eos/ctp-eos-pitch-boom-2022-800.jpg 800w, /images/ctp-eos/ctp-eos-pitch-boom-2022.jpg 1920w" sizes="(max-width: 800px) 100vw, 1920px" alt="Boom Festival 2022 main stage — a massive crowd under a vivid pink and purple canopy" loading="lazy" /></picture>
 
 Boom Festival 2022 — the psytrance community is one of the early-adopter audiences CTP-EOS reaches. Photo: Pawel Wieloch.
 
