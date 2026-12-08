@@ -88,7 +88,8 @@
     'Writing lights — Cosmo Special, 1974',
     'Disc over a cliff — Cosmo Special, 1974',
     'Flying saucer over Oregon — Cosmo Special, 1974',
-    'Reticle sighting — Cosmo Special, 1974'
+    'Reticle sighting — Cosmo Special, 1974',
+    'Belgian Wave — triangular lights over Belgium, 1989–1990'
   ];
   var slides=[].slice.call(banner.querySelectorAll('.hero-slide'));
   /* Each slide's own hero number, parsed from its image filename (hero-NN-...).
