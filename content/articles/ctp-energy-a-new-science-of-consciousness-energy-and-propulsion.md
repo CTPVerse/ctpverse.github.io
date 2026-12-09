@@ -69,7 +69,7 @@ Future Implications:
 Background and Development
 Origins:
     • Developed by Drazen Premate, who founded CTP Energy Corporation in Orlando,
-      Florida, in 2005.
+      Florida, in 2004.
     • Premate, holding degrees in physics and space sciences, studied C-energy since
       1985 and publicized his findings in 2005.
     • @resofactor (Alfred T.) continues promoting CTP Energy, having been mentored and
