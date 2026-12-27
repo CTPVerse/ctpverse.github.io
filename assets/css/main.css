@@ -1605,6 +1605,7 @@
     touch-action:pan-y;
   }
   .hero-slide img{-webkit-user-drag:none; user-select:none}
+  .hero-slide a{display:block; width:100%; height:100%}
   /* True dissolve, not a fade through black: the incoming slide is placed
      fully opaque UNDERNEATH the outgoing one, and the outgoing slide melts
      away on top of it over 2.8s. At every instant the two images sum to a

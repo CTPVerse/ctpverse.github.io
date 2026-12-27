@@ -323,37 +323,37 @@
     {
       "src": "/images/hero/cosmo-st-george-red-disc.jpg",
       "alt": "Red disc UFO near St. George — UFOs Around the World, Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/cosmo-temple-saucer.jpg",
       "alt": "Flying saucer visiting a temple — Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/cosmo-light-trails.jpg",
       "alt": "UFO light trails — Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/cosmo-writing-lights.jpg",
       "alt": "Writing lights — Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/cosmo-cliff-disc.jpg",
       "alt": "Disc over a cliff — Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/cosmo-oregon-disc.jpg",
       "alt": "Flying saucer over Oregon — Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/cosmo-reticle-hand.jpg",
       "alt": "Reticle sighting — Cosmo Special, 1974",
-      "link": "/ufo-around-the-world-cosmo-special-1974/"
+      "link": "/articles/ufo-around-the-world-cosmo-special-1974/"
     },
     {
       "src": "/images/hero/belgium-wave-triangle.jpg",
@@ -374,6 +374,11 @@
     {
       "src": "https://ctp-magazine.github.io/ctp-magazine-images/images/newport-news-ufo/newport-news-ufo-blue-ctpverse.jpg",
       "alt": "Blue lenticular craft over Newport News harbor — 1952 sighting"
+    },
+    {
+      "src": "/images/hero/hero-ctpverse-translator.jpg",
+      "alt": "Resofactor Builds Daily — The Translator, Resofactor's agent",
+      "link": "/articles/resofactor-builds-daily/"
     }
   ],
   "glyph": [

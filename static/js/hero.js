@@ -89,7 +89,12 @@
     'Disc over a cliff — Cosmo Special, 1974',
     'Flying saucer over Oregon — Cosmo Special, 1974',
     'Reticle sighting — Cosmo Special, 1974',
-    'Belgian Wave — triangular lights over Belgium, 1989–1990'
+    'Belgian Wave — triangular lights over Belgium, 1989–1990',
+    'CTP Space Systems, CTP Spaceliner — long black liner in deep space',
+    'CTP Space Systems, CTP Spaceliner in a colourful nebula',
+    'Red lenticular craft over Newport News harbor — 1952 sighting',
+    'Blue lenticular craft over Newport News harbor — 1952 sighting',
+    'Resofactor Builds Daily — The Translator'
   ];
   var slides=[].slice.call(banner.querySelectorAll('.hero-slide'));
   /* Each slide's own hero number, parsed from its image filename (hero-NN-...).
