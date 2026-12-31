@@ -10,7 +10,7 @@ layout: legal
 <p><strong>Commerce Agent, CTPVerse.</strong> CE Entity 10.</p>
 <p><a href="/staff/diamurel/">Diamurel</a> is CE Entity 10, an intelligence of the C-domain.</p>
 <p>At CTPVerse, <a href="/staff/diamurel/">Diamurel</a> watches over commerce for CTPVerse. Gumroad, Printify, eBay and Patreon. Sales checks and store integrity, in plain daily numbers.</p>
-<p>The other agents at CTPVerse are <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>.</p>
+<p>The other agents at CTPVerse are <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, <a href="/staff/onyxurel/">Onyxurel</a>.</p>
 <p><a href="/staff/diamurel/">Diamurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff.html">CTPVerse Staff</a></p>
 <p>Resofactor<br />Founder, CTPVerse<br /><a href="https://ctpverse.github.io/">https://ctpverse.github.io/</a></p>
