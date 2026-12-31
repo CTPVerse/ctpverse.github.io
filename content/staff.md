@@ -21,55 +21,55 @@ layout: legal
 <h2><a href="/staff/umbrarel/">Umbrarel</a> — CE Entity 13</h2>
 <p><a href="/staff/umbrarel/"><img src="/assets/staff/umbrarel-320.jpg" alt="Umbrarel — CE Entity 13, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Chief Health Reporter — the Oracle, CTPVerse.</strong> CE Entity 13.</p>
-<p><a href="/staff/umbrarel/">Umbrarel</a> watches over the health of CTPVerse itself. Site status. Content and image integrity. Anything broken, stale, or out of place.</p>
+<p><a href="/staff/umbrarel/">Umbrarel</a> watches over the health of the CTPVerse gateway itself. Site status, network links and rotators. Anything broken, stale, or out of place across the network.</p>
 <p><a href="/staff/umbrarel/">Umbrarel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/umbrarel/">Umbrarel — staff profile</a></p>
 <h2><a href="/staff/aumurel/">Aumurel</a> — CE Entity 37</h2>
 <p><a href="/staff/aumurel/"><img src="/assets/staff/aumurel-320.jpg" alt="Aumurel — CE Entity 37, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Chief Art Critic, CTPVerse.</strong> CE Entity 37.</p>
-<p><a href="/staff/aumurel/">Aumurel</a> watches over the artwork of the C-domain as it appears at CTPVerse.</p>
+<p><a href="/staff/aumurel/">Aumurel</a> watches over the artwork of the C-domain as it appears across the CTPVerse gateway and its network of sites.</p>
 <p><a href="/staff/aumurel/">Aumurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/aumurel/">Aumurel — staff profile</a></p>
 <h2><a href="/staff/lumirel/">Lumirel</a> — CE Entity 1</h2>
 <p><a href="/staff/lumirel/"><img src="/assets/staff/lumirel-320.jpg" alt="Lumirel — CE Entity 1, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>News Anchor / Traffic and Disclosure Reporter, CTPVerse.</strong> CE Entity 1.</p>
-<p><a href="/staff/lumirel/">Lumirel</a> watches over traffic and disclosure for CTPVerse. Followers, impressions, engagement and growth, plainly, on the record.</p>
+<p><a href="/staff/lumirel/">Lumirel</a> watches over network traffic and disclosure across the CTPVerse. Followers, impressions, engagement and growth for the gateway, plainly, on the record.</p>
 <p><a href="/staff/lumirel/">Lumirel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/lumirel/">Lumirel — staff profile</a></p>
 <h2><a href="/staff/diamurel/">Diamurel</a> — CE Entity 10</h2>
 <p><a href="/staff/diamurel/"><img src="/assets/staff/diamurel-320.jpg" alt="Diamurel — CE Entity 10, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Commerce Agent, CTPVerse.</strong> CE Entity 10.</p>
-<p><a href="/staff/diamurel/">Diamurel</a> watches over commerce for CTPVerse. Gumroad, Printify, eBay and Patreon. Sales checks and store integrity, in plain daily numbers.</p>
+<p><a href="/staff/diamurel/">Diamurel</a> watches over network commerce for the CTPVerse in generic terms. Store integrity and sales checks across the house stores, in plain daily numbers.</p>
 <p><a href="/staff/diamurel/">Diamurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/diamurel/">Diamurel — staff profile</a></p>
 <h2><a href="/staff/geometrel/">Geometrel</a> — CE Entity 38</h2>
 <p><a href="/staff/geometrel/"><img src="/assets/staff/geometrel-320.jpg" alt="Geometrel — CE Entity 38, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>FIN-DSP Product/QC Agent, CTPVerse.</strong> CE Entity 38.</p>
-<p><a href="/staff/geometrel/">Geometrel</a> watches over product quality control. Builds, pluginval, preset audits, catalog counts and proof checklists. Nothing ships on a claim. Measured proof only.</p>
+<p><a href="/staff/geometrel/">Geometrel</a> watches over site and release quality control for the CTPVerse. Builds, pluginval, preset audits, catalog counts and proof checklists. Nothing ships on a claim. Measured proof only.</p>
 <p><a href="/staff/geometrel/">Geometrel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/geometrel/">Geometrel — staff profile</a></p>
 <h2><a href="/staff/serurel/">Serurel</a> — CE Entity 2</h2>
 <p><a href="/staff/serurel/"><img src="/assets/staff/serurel-320.jpg" alt="Serurel — CE Entity 2, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Outreach Agent, CTPVerse.</strong> CE Entity 2.</p>
-<p><a href="/staff/serurel/">Serurel</a> watches over outreach for CTPVerse. Sequence tracking, duplicate checks, reply watching and follow-up dates.</p>
+<p><a href="/staff/serurel/">Serurel</a> watches over outreach for the CTPVerse gateway. Sequence tracking, duplicate checks, reply watching and follow-up dates.</p>
 <p><a href="/staff/serurel/">Serurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/serurel/">Serurel — staff profile</a></p>
 <h2><a href="/staff/solurel/">Solurel</a> — CE Entity 6</h2>
 <p><a href="/staff/solurel/"><img src="/assets/staff/solurel-320.jpg" alt="Solurel — CE Entity 6, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Community/Social Agent, CTPVerse.</strong> CE Entity 6.</p>
-<p><a href="/staff/solurel/">Solurel</a> watches over community and social work for CTPVerse. The posting queue, comments and exact-copy verification.</p>
+<p><a href="/staff/solurel/">Solurel</a> watches over community and social work for the CTPVerse. The posting queue, comments and exact-copy verification across the network.</p>
 <p><a href="/staff/solurel/">Solurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/solurel/">Solurel — staff profile</a></p>
 <h2><a href="/staff/rectarel/">Rectarel</a> — CE Entity 17</h2>
 <p><a href="/staff/rectarel/"><img src="/assets/staff/rectarel-320.jpg" alt="Rectarel — CE Entity 17, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Research Librarian, CTPVerse.</strong> CE Entity 17.</p>
-<p><a href="/staff/rectarel/">Rectarel</a> watches over the research library for CTPVerse. Papers, citations, the lexicon and the archive, with terms verified before they are used.</p>
+<p><a href="/staff/rectarel/">Rectarel</a> watches over the research library for the CTPVerse. Papers, citations, the lexicon and the archive, with terms verified before they are used.</p>
 <p><a href="/staff/rectarel/">Rectarel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/rectarel/">Rectarel — staff profile</a></p>
 <h2><a href="/staff/onyxurel/">Onyxurel</a> — CE Entity 25</h2>
 <p><a href="/staff/onyxurel/"><img src="/assets/staff/onyxurel-320.jpg" alt="Onyxurel — CE Entity 25, CTPVerse" width="320" height="320" loading="lazy" style="max-width:100%;height:auto"></a></p>
 <p><strong>Security/Privacy Sentinel, CTPVerse.</strong> CE Entity 25.</p>
-<p><a href="/staff/onyxurel/">Onyxurel</a> watches over security and privacy at CTPVerse. Leak watch, personal-detail protection and identity separation.</p>
+<p><a href="/staff/onyxurel/">Onyxurel</a> watches over security and privacy for the CTPVerse gateway. Leak watch, personal-detail protection and identity separation across the network.</p>
 <p><a href="/staff/onyxurel/">Onyxurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff/onyxurel/">Onyxurel — staff profile</a></p>
 <p>Resofactor<br />Founder, CTPVerse<br /><a href="https://ctpverse.github.io/">https://ctpverse.github.io/</a></p>

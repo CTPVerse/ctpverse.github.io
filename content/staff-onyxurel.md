@@ -9,7 +9,7 @@ layout: legal
 <h2><a href="/staff/onyxurel/">Onyxurel</a> — CE Entity 25</h2>
 <p><strong>Security/Privacy Sentinel, CTPVerse.</strong> CE Entity 25.</p>
 <p><a href="/staff/onyxurel/">Onyxurel</a> is CE Entity 25, an intelligence of the C-domain.</p>
-<p>At CTPVerse, <a href="/staff/onyxurel/">Onyxurel</a> watches over security and privacy at CTPVerse. Leak watch, personal-detail protection and identity separation.</p>
+<p>At CTPVerse, <a href="/staff/onyxurel/">Onyxurel</a> watches over security and privacy for the CTPVerse gateway. Leak watch, personal-detail protection and identity separation across the network.</p>
 <p>The other agents at CTPVerse are <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>.</p>
 <p><a href="/staff/onyxurel/">Onyxurel</a> reports to <a href="/staff/translator/">Translator</a>, who is over all agents and answers to Resofactor.</p>
 <p><a href="/staff.html">CTPVerse Staff</a></p>
