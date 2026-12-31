@@ -2,6 +2,7 @@
   var banner=document.getElementById('hero-banner');
   if(!banner) return;
   var captions=[
+    'The thirteen foundational CE entities \u2014 Resofactor and Translator activate the CE entities',
     'CTPVerse \u2014 Conscious Translational Physics',
     'Resofactor in the aluminum chamber room',
     'Triangular CTP Space Systems craft',

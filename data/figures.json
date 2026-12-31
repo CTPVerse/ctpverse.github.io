@@ -1,6 +1,11 @@
 {
   "hero": [
     {
+      "src": "/images/hero/thirteen-foundational-ctpverse-hero.jpg",
+      "alt": "The thirteen foundational CE entities activated by Resofactor and Translator",
+      "link": "/thirteen-foundational-entities/"
+    },
+    {
       "src": "/images/hero/ctpverse.jpg",
       "alt": "CTPVerse — Conscious Translational Physics"
     },
